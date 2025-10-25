@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<salle_sport>
+  <Clients>
+    <Client id="A1">
+      <Nom>Hajlaoui</Nom>
+      <Prenom>Balkis</Prenom>
+      <Tel>12345678</Tel>
+      <Abonnement type="Annuel" prix="300"/>
+    </Client>
+    <Client id="C2">
+      <Nom>Hajlaoui</Nom>
+      <Prenom>Balsène</Prenom>
+      <Email>amine.benali@example.com</Email>
+      <Telephone>98765432</Telephone>
+      <DateInscription>2025-01-10</DateInscription>
+      <Abonnement type="Mensuel" prix="40" duree="1"/>
+    </Client>
+  </Clients>
+  <Entraineurs>
+    <Entraineur id="E1">
+      <Nom>Balsam</Nom>
+      <Prenom>Hajlaoui</Prenom>
+      <Specialite>Fitness</Specialite>
+    </Entraineur>
+    <Entraineur id="E2">
+      <Nom>Hajlaoui</Nom>
+      <Prenom>Binen</Prenom>
+      <Specialite>Cardio</Specialite>
+    </Entraineur>
+  </Entraineurs>
+</salle_sport>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           elementFormDefault="qualified">
+
+  <xs:element name="salle_sport">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="Clients" minOccurs="0">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Client" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="Nom" type="xs:string"/>
+                    <xs:element name="Prenom" type="xs:string"/>
+                    <xs:element name="Tel" type="xs:string" minOccurs="0"/>
+                    <xs:element name="Email" type="xs:string" minOccurs="0"/>
+                    <xs:element name="DateInscription" type="xs:date" minOccurs="0"/>
+                    <xs:element name="Abonnement">
+                      <xs:complexType>
+                        <xs:attribute name="type" type="xs:string" use="required"/>
+                        <xs:attribute name="prix" type="xs:decimal" use="required"/>
+                        <xs:attribute name="duree" type="xs:integer" use="optional"/>
+                      </xs:complexType>
+                    </xs:element>
+                  </xs:sequence>
+                  <xs:attribute name="id" type="xs:string" use="required"/>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+
+        <xs:element name="Entraineurs" minOccurs="0">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Entraineur" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="Nom" type="xs:string"/>
+                    <xs:element name="Prenom" type="xs:string"/>
+                    <xs:element name="Specialite" type="xs:string"/>
+                  </xs:sequence>
+                  <xs:attribute name="id" type="xs:string" use="required"/>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+</xs:schema>
